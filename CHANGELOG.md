@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.1] - 2026-11-29
+
+### Changed
+
+- **Internal cleanup only; no behavior changes.** The source was adjusted
+  to satisfy newer lint rules. The public API and the plugin's behavior
+  are unchanged: the v4.0.0 test suite passes against this version
+  without modification.
+
 ## [4.0.0] - 2026-07-07
 
 ### Removed
@@ -344,7 +353,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`'The canvas has already been opened.'`) due to a copy-paste from
   `gOpen`'s double-open guard.
 
-[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.0...HEAD
+[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.1...HEAD
+[4.0.1]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v3.0.1...v4.0.0
 [3.0.1]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v2.0.0...v3.0.0
