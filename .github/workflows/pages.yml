@@ -1,14 +1,27 @@
 name: Deploy Pages
 
-# Runs after the Release workflow finishes (instead of racing it on the same
-# main push) so the site never goes live for a version whose release failed.
-# Docs-only pushes still deploy: Release completes successfully as a no-op.
+# The site (live demo + API docs) reflects the latest *released* version, not
+# the tip of main: main is the development branch and may contain unreleased
+# changes, while users install the package from npm. So this builds from the
+# latest `v<version>` tag.
+#
+# Runs after the Release workflow finishes, so a new tag exists by the time
+# the site is built, and the site never goes live for a version whose release
+# failed. Pushes that release nothing rebuild the same released version.
+#
+# To publish from another ref (for example a docs-only fix on main), run this
+# workflow manually and set the `ref` input.
 on:
   workflow_run:
     workflows: [Release]
     types: [completed]
     branches: [main]
   workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag, or commit to build. Leave empty for the latest release tag.
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -28,12 +41,27 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
+      - name: Find the ref to build
+        id: target
+        env:
+          INPUT_REF: ${{ inputs.ref }}
+        run: |
+          if [ -n "$INPUT_REF" ]; then
+            ref="$INPUT_REF"
+          else
+            ref=$(git ls-remote --tags --refs --sort=-v:refname \
+              "https://github.com/${GITHUB_REPOSITORY}.git" 'v*' |
+              head -n 1 | sed 's#.*refs/tags/##')
+          fi
+          if [ -z "$ref" ]; then
+            echo "No release tag found." >&2
+            exit 1
+          fi
+          echo "Building from $ref"
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          # Deploy the commit whose Release run just succeeded; without this,
-          # a concurrent push to main could go live before its own Release
-          # finishes. Falls back to the branch head for workflow_dispatch.
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          ref: ${{ steps.target.outputs.ref }}
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6
         with:
