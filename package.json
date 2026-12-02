@@ -1,6 +1,6 @@
 {
   "name": "kei-lisp-plugin-graphics",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "description": "Canvas2D graphics plugin for the kei-lisp interpreter",
   "author": "Keisuke Ikeda",
   "license": "MIT",
