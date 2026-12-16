@@ -97,7 +97,7 @@ describe('bundled Lisp patterns (lisp/)', () => {
       expect(interpreter.evalString('(gpalette 8)')).toBe('#4e79a7');
     });
 
-    it('gpalette wraps negative indexes (kei-lisp mod truncates toward zero)', () => {
+    it('gpalette wraps negative indexes', () => {
       const { interpreter } = makeInterpreter();
       interpreter.evalString('(load "lisp/palette.lisp")');
       expect(interpreter.evalString('(gpalette -1)')).toBe('#9c755f');
