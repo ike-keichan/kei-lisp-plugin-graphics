@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Support for kei-lisp 4.** The `kei-lisp` peer dependency is now
+  `^3.0.1 || ^4.0.0`. With kei-lisp 4, `gpalette` of v4.0.2 and earlier
+  answers wrong colors, because `nth` counts from 0 there; v4.0.3 and later
+  answer the same colors on either version. (#99)
+
 ## [4.0.3] - 2026-12-16
 
 ### Changed

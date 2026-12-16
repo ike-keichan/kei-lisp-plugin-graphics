@@ -27,10 +27,10 @@ canvas silently ignores invalid strings and keeps the previous color).
 Calling them with no arguments signals as usual — except `gclear`,
 whose no-argument form paints the canvas white.
 
-Numeric arguments accept any kei-lisp v3 number — integer, float, or exact
+Numeric arguments accept any kei-lisp number — integer, float, or exact
 rational (e.g. the result of `(/ 5 2)`) — and are converted to floats before
-they reach the Canvas API. Value-returning functions follow the v3 numeric
-tower: `gwidth` / `gheight` / `gpixel` return exact integers
+they reach the Canvas API. Value-returning functions follow the kei-lisp
+numeric tower: `gwidth` / `gheight` / `gpixel` return exact integers
 (`(integerp (gwidth))` → `t`), while `gmeasure-text` returns a float.
 
 Enum-string setters (`gline-cap`, `gline-join`, `gtext-align`,

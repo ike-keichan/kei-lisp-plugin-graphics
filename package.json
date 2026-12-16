@@ -66,7 +66,7 @@
     "fix:lint-config": "eslint ./*.{js,mjs} \"./configs/**/*.mjs\" \"./e2e/**/*.mjs\" \"./examples/*.js\" \"./examples/shims/**/*.js\" --fix"
   },
   "peerDependencies": {
-    "kei-lisp": "^3.0.1"
+    "kei-lisp": "^3.0.1 || ^4.0.0"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.4",
