@@ -2,8 +2,8 @@
 
 The npm package ships loadable Lisp pattern files under `lisp/`, so common
 drawing helpers are available right after installation. They are written
-against the `g…` functions this plugin registers and use kei-lisp v3's
-`load` (kei-lisp #44):
+against the `g…` functions this plugin registers and use
+kei-lisp's `load` (kei-lisp #44):
 
 ```lisp
 (load "node_modules/kei-lisp-plugin-graphics/lisp/grid.lisp")
