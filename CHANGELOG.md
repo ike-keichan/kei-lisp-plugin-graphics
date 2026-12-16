@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.3] - 2026-12-16
+
+### Changed
+
+- **Dependency and tooling updates only; no intended behavior changes.**
+  The published files differ from v4.0.2 because of these changes:
+
+  <!-- cspell:disable -->
+
+  - refactor: gpalette を、kei-lisp の nth と mod の違いに左右されない書き方に変える (#96)
+  - chore(deps-dev): npm-run-all を npm-run-all2 に替え、警告の出ている間接的な依存を上げる (#95)
+  - chore(deps-dev): bump the dev-dependencies group across 1 directory with 15 updates (#94)
+  - chore(deps): bump the github-actions group across 1 directory with 3 updates (#93)
+  - ci: リリースの Issue を、リリースするものがあるときだけ作る (#92)
+  - ci: リリースのプルリクエストを、main の変更に合わせて更新し、次の版が変わったら作り直す (#91)
+  - ci: 自動で作るリリースのプルリクエストを、状況の Issue に Development でつなぐ (#88)
+
+  <!-- cspell:enable -->
+
 ## [4.0.2] - 2026-12-02
 
 ### Changed
@@ -368,7 +387,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`'The canvas has already been opened.'`) due to a copy-paste from
   `gOpen`'s double-open guard.
 
-[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.2...HEAD
+[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.3...HEAD
+[4.0.3]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v3.0.1...v4.0.0
