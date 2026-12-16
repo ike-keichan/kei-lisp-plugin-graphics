@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.1.0] - 2026-12-16
+
 ### Added
 
 - **Support for kei-lisp 4.** The `kei-lisp` peer dependency is now
@@ -394,7 +396,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`'The canvas has already been opened.'`) due to a copy-paste from
   `gOpen`'s double-open guard.
 
-[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.3...HEAD
+[unreleased]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.1.0...HEAD
+[4.1.0]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.3...v4.1.0
 [4.0.3]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/ike-keichan/kei-lisp-plugin-graphics/compare/v4.0.0...v4.0.1
