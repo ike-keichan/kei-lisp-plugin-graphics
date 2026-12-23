@@ -51,14 +51,14 @@ describe.skipIf(createCanvas === undefined)('integration with @napi-rs/canvas', 
     const interpreter = makeRealInterpreter(20, 20);
     interpreter.evalString('(gopen) (gfill-color 255 0 0) (gfill-rect 0 0 20 20)');
     const pixel = interpreter.evalString('(gpixel 10 10)');
-    expect(Cons.toString(pixel as Cons)).toBe('(255 0 0 255)');
+    expect(Cons.toString(pixel)).toBe('(255 0 0 255)');
   });
 
   it('round-trips a single pixel via gset-pixel / gpixel', () => {
     const interpreter = makeRealInterpreter(10, 10);
     interpreter.evalString('(gopen) (gset-pixel 3 4 12 34 56 255)');
     const pixel = interpreter.evalString('(gpixel 3 4)');
-    expect(Cons.toString(pixel as Cons)).toBe('(12 34 56 255)');
+    expect(Cons.toString(pixel)).toBe('(12 34 56 255)');
   });
 
   it('gmeasure-text returns a positive width from a real context', () => {
