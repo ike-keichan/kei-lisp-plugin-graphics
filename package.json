@@ -87,7 +87,7 @@
     "eslint-plugin-unused-imports": "^4.4.1",
     "globals": "^17.6.0",
     "happy-dom": "^21.0.4",
-    "kei-lisp": "^3.0.1",
+    "kei-lisp": "^4.0.0",
     "knip": "^6.24.0",
     "npm-run-all2": "^9.1.0",
     "playwright": "^1.61.1",
