@@ -63,8 +63,8 @@ importers:
         specifier: ^21.0.4
         version: 21.0.4
       kei-lisp:
-        specifier: ^3.0.1
-        version: 3.0.2
+        specifier: ^4.0.0
+        version: 4.0.0
       knip:
         specifier: ^6.24.0
         version: 6.55.0
@@ -2041,8 +2041,8 @@ packages:
     resolution: {integrity: sha512-eQQBjBnsVtGacsG9uJNB8qOr3yA8rga4wAaGG1qRcBzSIvfhERLrWxMAM1hp5fcS6Abo8M4+bUBTekYR0qTPQw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  kei-lisp@3.0.2:
-    resolution: {integrity: sha512-UUTvZfPCrb9T4s3R46Px8VPQPKMX2X8l/fCZfREDPWQDmZxLJghHPF6tVlEj7QiEB8OM/ZZcOnhirKAW6NaZUA==}
+  kei-lisp@4.0.0:
+    resolution: {integrity: sha512-x+Ry5nyVO4DbJoBK+e5zbxGVbdrLn5u1gtUT+2H/nVzc3bVywBjW9ndTYIZ5BSpbXj6svHt56HQ+dporF0942g==}
     engines: {node: '>=24.0.0'}
     hasBin: true
 
@@ -4489,7 +4489,7 @@ snapshots:
 
   jsx-ast-utils-x@0.1.0: {}
 
-  kei-lisp@3.0.2: {}
+  kei-lisp@4.0.0: {}
 
   keyv@5.6.0:
     dependencies:
