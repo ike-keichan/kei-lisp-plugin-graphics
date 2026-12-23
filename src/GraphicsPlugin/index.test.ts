@@ -1026,7 +1026,7 @@ describe('GraphicsPlugin', () => {
       const { plugin, ctx } = openPlugin();
       const result = call(plugin, 'gpixel', 3, 4);
       expect(ctx.getImageData).toHaveBeenCalledWith(3, 4, 1, 1);
-      expect(Cons.toString(result as Cons)).toBe('(10 20 30 255)');
+      expect(Cons.toString(result)).toBe('(10 20 30 255)');
     });
 
     it('gset-pixel writes a 1x1 ImageData at the given position', () => {
